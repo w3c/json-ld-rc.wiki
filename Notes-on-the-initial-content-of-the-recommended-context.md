@@ -87,6 +87,7 @@ Based on earlier discussions, the following terms have been added to help the do
 
 - `"type":"@type"`
 - `"id":"@type"`
+- `"none":"@none"`
 - `"label": "rdf:label"`
 - `"comment": "rdf:comment"`
 - `"isDefinedBy": {"@id" : "rdfs:isDefinedBy", "@type" : "@id"}`
