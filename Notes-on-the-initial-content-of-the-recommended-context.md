@@ -88,9 +88,13 @@ Based on earlier discussions, the following terms have been added to help the do
 - `"type":"@type"`
 - `"id":"@type"`
 - `"none":"@none"`
+- `"direction":"@direction"`,
+- `"language":"@language",
 - `"label": "rdfs:label"`
 - `"comment": "rdfs:comment"`
 - `"isDefinedBy": {"@id" : "rdfs:isDefinedBy", "@type" : "@id"}`
 - `"seeAlso": {"@id" : "rdfs:seeAlso", "@type" : "@id"}`
 - `"HTML": "rdf:HTML"`
+- `"JSON": "rdf:JSON"`
+
 
